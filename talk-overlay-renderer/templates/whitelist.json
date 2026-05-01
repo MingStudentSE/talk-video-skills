@@ -1,0 +1,22 @@
+{
+  "section_transition": {
+    "categories": ["02_文字特效", "08_转场"],
+    "preferred": ["title-stagger-lines", "title-split-reveal", "transition-flash-white", "transition-diagonal-wipe"]
+  },
+  "concept_card": {
+    "categories": ["03_字卡", "01_图解场景_土拨鼠影片"],
+    "preferred": ["yt-core-flow", "yt-three-dimensions", "yt-ai-skill-network", "card-split", "card-outline"]
+  },
+  "step_reveal": {
+    "categories": ["03_字卡", "04_数据可视化"],
+    "preferred": ["card-stagger", "card-from-left", "dataviz-gantt", "yt-dev-flow-steps"]
+  },
+  "highlight_callout": {
+    "categories": ["02_文字特效", "03_字卡", "09_字幕CC"],
+    "preferred": ["title-kinetic-bounce", "title-shimmer", "title-split-reveal", "subtitle-cinematic"]
+  },
+  "subscribe_cta": {
+    "categories": ["07_片头片尾", "05_社群媒体"],
+    "preferred": ["outro-comment-cta", "outro-subscribe-cta", "yt-like-subscribe-bell"]
+  }
+}
